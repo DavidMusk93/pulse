@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "cluster": "doubao",
+  "psm": "data.tide.doubao",
+  "inventory": {
+    "repository": "/Users/bytedance/Documents/01_Projects/fleet-ops",
+    "commit": "26aa780",
+    "path": "hosts",
+    "sha256": "c63a1ed1d413ba57dac11c39bfc5b497f3b2b3acd57ab38054a9067f090978ef",
+    "tag": "doubao",
+    "max_hosts": 15
+  },
+  "hosts": [
+    "fdbd:dc02:e:137::47",
+    "fdbd:dc02:e:289::41",
+    "fdbd:dc02:e:331::42",
+    "fdbd:dc02:e:333::21",
+    "fdbd:dc02:e:337::13",
+    "fdbd:dc02:e:385::19",
+    "fdbd:dc03:f:41a::48",
+    "fdbd:dc02:e:137::43",
+    "fdbd:dc03:14:600::32",
+    "fdbd:dc07:2:81c::37",
+    "fdbd:dc07:2:81c::38",
+    "fdbd:dc07:2:81c::39",
+    "fdbd:dc07:2:81e::37",
+    "fdbd:dc07:2:81e::38",
+    "fdbd:dc07:2:81e::39"
+  ],
+  "install_root": "/data24/otf/pulse",
+  "service": "pulse-agent.service",
+  "agent_role": "agent",
+  "coordinators": [
+    "fdbd:dc05:11:634::45",
+    "fdbd:dc05:13:10c::40",
+    "fdbd:dc07:0:810::44"
+  ],
+  "artifacts": {
+    "jar_sha256": "a6500e3b404d7414dd4a324b5dc38291b13ddb887d935dca29169e5094363115",
+    "host_jar_overrides": {},
+    "donor_host": "fdbd:dc02:e:137::47",
+    "java_version": "25.0.4",
+    "java_binary_sha256": "5d30130944347d3f88cff3b15a7d792ba52a7f9035b10e2aca0d73f4c86214e7",
+    "jre_archive": "OpenJDK25U-jre_x64_linux_hotspot_25.0.4_7.tar.gz",
+    "jre_archive_sha256": "aed3915f8facc0c80733ab2448bb0df4b494a36a2c5759e9a6e1eb979720f2b3",
+    "tasks": {
+      "prepare-disk-layout.sh": "aea80ffebb2077aa5d5df026c6aa0e01c4c734537fcda51bc9e1ffc3a6d3c59e",
+      "analyze-block-layout.py": "721f9caeade2712293d11315752d48aa3079ce2885387e8a5b586fad773d8208",
+      "repair-corrupt-sqlite3.sh": "7e18407dd9a0d36e91407be8a530df61c0bce440c7e52376ae0cb959e9d22d76"
+    }
+  },
+  "recovery": {
+    "environment_template": "docs/cluster/pulse-agent.env.template",
+    "unit_template": "docs/cluster/pulse-agent.service",
+    "preserve_coordinator": true,
+    "compare_sha256_before_upload": true,
+    "restart_agent_for_task_only_changes": false,
+    "evidence_root": ".tmp/auto-ops/",
+    "verified_at": "2026-11-27"
+  }
+}

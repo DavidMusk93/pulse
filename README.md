@@ -74,6 +74,7 @@ Cluster deployment follows the auto-ops central runtime contract in `/Users/byte
 - Coordinator service: `pulse-coordinator.service`
 - Agent service: `pulse-agent.service`
 - Scripts: `docs/script/pulse-cdn-new-*.sh`
+- Cluster manifests and recovery contract: [docs/cluster/](docs/cluster/README.md)
 
 Coordinator runs with:
 

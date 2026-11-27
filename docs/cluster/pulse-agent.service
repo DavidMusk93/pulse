@@ -1,0 +1,17 @@
+[Unit]
+Description=Pulse pulse-agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+EnvironmentFile=/data24/otf/pulse/etc/pulse-agent.env
+WorkingDirectory=/data24/otf/pulse
+ExecStart=/data24/otf/pulse/jre/bin/java $PULSE_AGENT_JAVA_OPTS -cp /data24/otf/pulse/bin/pulse.jar com.bytedance.pulse.PulseAgentApp
+Restart=always
+RestartSec=3
+StandardOutput=append:/data24/otf/pulse/logs/pulse-agent.log
+StandardError=append:/data24/otf/pulse/logs/pulse-agent.err
+
+[Install]
+WantedBy=multi-user.target
