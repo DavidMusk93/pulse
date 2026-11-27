@@ -12,6 +12,11 @@ the manifest before every operation and update the manifest when membership
 changes. A different whole-file inventory digest also requires reviewing the
 selected tag; unrelated tag edits do not authorize expanding this scope.
 
+The CDN inventory tag `cdn_new` maps to runtime cluster `cdn2`. Existing CDN
+Agents use the historical role labels `cdn_new` or `unknown`; these are explicit
+accepted existing values in its manifest. Newly restored Agents use `agent`.
+Recovery preserves valid existing metadata and does not normalize all labels.
+
 CDN's three Coordinator hosts share `/data24/otf/pulse/bin/pulse.jar` with their
 Agent. Their `host_jar_overrides` pin the currently deployed Coordinator build.
 Do not replace that JAR with the ordinary Agent build or restart the Coordinator

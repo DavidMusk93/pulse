@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "cluster": "cdn_new",
+  "cluster": "cdn2",
   "psm": "data.tide.cdn_new",
   "inventory": {
     "repository": "/Users/bytedance/Documents/01_Projects/fleet-ops",
@@ -65,6 +65,7 @@
   "install_root": "/data24/otf/pulse",
   "service": "pulse-agent.service",
   "agent_role": "agent",
+  "accepted_existing_agent_roles": ["cdn_new", "unknown"],
   "coordinators": [
     "fdbd:dc05:11:634::45",
     "fdbd:dc05:13:10c::40",
